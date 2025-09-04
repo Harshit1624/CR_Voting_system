@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Online Voting System For College CR'S</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" id="home-link">Home</a></li>
+                    <li><a href="#" id="register-link">Register</a></li>
+                    <li><a href="#" id="login-link">Login</a></li>
+                    <li><a href="#" id="results-link">Results</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home-section">
+            <h2>Welcome to Our Online Voting Platform</h2>
+            <p>Cast your vote securely from anywhere at any time. Participate in democracy with just a few clicks.</p>
+            <div class="cta-buttons">
+                <button id="register-btn" class="btn">Register Now</button>
+                <button id="login-btn" class="btn">Login to Vote</button>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="register-section" class="hidden">
+            <h2>Voter Registration</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="id-number">National ID Number</label>
+                    <input type="text" id="id-number" required>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" required>
+                </div>
+                <button type="submit" class="btn">Register</button>
+            </form>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login-section" class="hidden">
+            <h2>Voter Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </section>
+
+        <!-- Voting Section -->
+        <section id="voting-section" class="hidden">
+            <h2>Cast Your Vote For CR'S</h2>
+            <div class="election-info">
+                <h3>CR'S  Election 2025</h3>
+                <p>Select your preferred candidate and click "Submit Vote"</p>
+            </div>
+            <div class="candidates-grid" id="candidates-container">
+                <!-- Candidates will be added dynamically -->
+            </div>
+            <button id="submit-vote" class="btn hidden">Submit Vote</button>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="hidden">
+            <h2>Election Results</h2>
+            <div class="results-container">
+                <canvas id="results-chart"></canvas>
+            </div>
+            <div class="results-table" id="results-table">
+                <!-- Results will be added dynamically -->
+            </div>
+        </section>
+
+        <!-- Confirmation Section -->
+        <section id="confirmation-section" class="hidden">
+            <div class="confirmation-box">
+                <h2>Thank You for Voting!</h2>
+                <p>Your vote has been successfully recorded.</p>
+                <p>A confirmation has been sent to your registered email.</p>
+                <button id="view-results" class="btn">View Results</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Online Voting System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
